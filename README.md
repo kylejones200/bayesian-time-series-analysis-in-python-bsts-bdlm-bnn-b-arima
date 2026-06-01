@@ -11,14 +11,7 @@ Bayesian models provide a flexible framework for time series analysis that exten
 
 Let's look at four ways to apply Bayesian approaches to time series: Bayesian ARIMA, Bayesian Structural Time Series (BSTS), Bayesian Dynamic Linear Models (BDLMs), and Bayesian Neural Networks (BNNs).
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
